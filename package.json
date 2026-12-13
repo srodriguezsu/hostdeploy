@@ -1,0 +1,48 @@
+{
+  "name": "hostdeploy",
+  "version": "0.1.0",
+  "description": "Deploy static sites to Hostinger (or any FTP/SFTP host) in one command. Uploads only what changed.",
+  "author": "srodriguezsu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srodriguezsu/hostdeploy.git"
+  },
+  "homepage": "https://github.com/srodriguezsu/hostdeploy#readme",
+  "bugs": {
+    "url": "https://github.com/srodriguezsu/hostdeploy/issues"
+  },
+  "type": "module",
+  "bin": {
+    "hostdeploy": "bin/hostdeploy.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "hostinger",
+    "deploy",
+    "ftp",
+    "ftps",
+    "sftp",
+    "static-site",
+    "astro",
+    "vite",
+    "cli",
+    "upload"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "basic-ftp": "^5.0.5",
+    "ssh2-sftp-client": "^12.0.1"
+  },
+  "devDependencies": {
+    "ftp-srv": "^4.6.3"
+  }
+}
